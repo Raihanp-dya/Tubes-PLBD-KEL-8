@@ -1,0 +1,3 @@
+@media print {
+  aside, .topbar, .noprint { display: none !important; }
+}

@@ -1,0 +1,47 @@
+/* Kerangka halaman: sidebar, topbar, grid */
+.app { display: grid; grid-template-columns: 220px 1fr; min-height: 100vh; }
+
+aside {
+  background: var(--card);
+  border-right: 1px solid var(--bd);
+  padding: 20px 14px;
+  position: sticky; top: 0; height: 100vh;
+}
+.logo { font-size: 26px; font-weight: 800; letter-spacing: -.03em; color: var(--pr); padding: 0 8px 18px; }
+.logo i { color: var(--ac); font-style: normal; }
+
+nav a {
+  display: block; padding: 10px 12px; margin-bottom: 2px;
+  border-radius: 8px; color: var(--mu); text-decoration: none; font-weight: 600;
+}
+nav a.is-active { background: var(--prs); color: var(--pr); }
+
+.topbar {
+  display: flex; gap: 12px; align-items: center; justify-content: space-between; flex-wrap: wrap;
+  padding: 14px 28px; background: var(--card); border-bottom: 1px solid var(--bd);
+}
+.topbar b { font-size: 15px; }
+.topbar small { color: var(--mu); }
+
+main { padding: 24px 28px 48px; max-width: 1180px; }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin-bottom: 18px; }
+.grid-chart  { display: grid; grid-template-columns: 1.4fr 1fr; gap: 14px; margin-bottom: 14px; }
+.grid-tables { display: grid; grid-template-columns: 1.3fr 1fr; gap: 14px; }
+.grid-pos    { display: grid; grid-template-columns: 1.2fr 1fr; gap: 14px; }
+
+/* Halaman login */
+.auth { min-height: 100vh; display: grid; place-items: center; padding: 16px; }
+.auth .box { width: 100%; max-width: 360px; }
+
+@media (max-width: 860px) {
+  .app { grid-template-columns: 1fr; }
+  aside { position: static; height: auto; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding: 10px 14px; }
+  .logo { padding: 0 10px 0 0; }
+  nav { display: flex; gap: 4px; overflow-x: auto; }
+  nav a { white-space: nowrap; }
+  main { padding: 16px; }
+  .topbar { padding: 12px 16px; }
+  .grid-chart, .grid-tables, .grid-pos { grid-template-columns: 1fr; }
+  .items { max-height: 40vh; }
+}

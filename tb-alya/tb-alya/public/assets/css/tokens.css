@@ -1,0 +1,20 @@
+/* Design token: warna. Dark mode mengikuti pengaturan perangkat. */
+:root {
+  --bg: #f4f6fa;  --card: #fff;   --tx: #14213d; --mu: #667085; --bd: #e3e8f0;
+  --pr: #1e3a8a;  --prs: #e8edfb;
+  --ac: #f26a1b;  --acs: #fdeede; --act: #b8470a;
+  --ok: #0f7b45;  --oks: #e3f5ea;
+  --wr: #b42318;  --wrs: #fdebe9;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0e1424;  --card: #172038; --tx: #e8ecf6; --mu: #9aa5bd; --bd: #27324f;
+    --pr: #8fa8ff; --prs: #212c4e;
+    --ac: #ff8a4c; --acs: #3a2414; --act: #ff8a4c;
+    --ok: #4cd08a; --oks: #13302a;
+    --wr: #ff8a7e; --wrs: #3a1e22;
+    color-scheme: dark;
+  }
+}

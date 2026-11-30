@@ -1,0 +1,60 @@
+[27-Nov-2026 08:05:46 Asia/Makassar] PDOException: SQLSTATE[HY000] [1049] Unknown database 'tb_alya' in C:\ITK\SEMSTER 3\BASIS-DATA\Tubes-PL-KEL-8\tb-alya\tb-alya\app\Core\Database.php:19
+Stack trace:
+#0 C:\ITK\SEMSTER 3\BASIS-DATA\Tubes-PL-KEL-8\tb-alya\tb-alya\app\Core\Database.php(19): PDO->__construct('mysql:host=127....', 'root', Object(SensitiveParameterValue), Array)
+#1 C:\ITK\SEMSTER 3\BASIS-DATA\Tubes-PL-KEL-8\tb-alya\tb-alya\app\Core\Database.php(31): App\Core\Database::pdo()
+#2 C:\ITK\SEMSTER 3\BASIS-DATA\Tubes-PL-KEL-8\tb-alya\tb-alya\app\Core\Database.php(45): App\Core\Database::run('SELECT id, nama...', Array)
+#3 C:\ITK\SEMSTER 3\BASIS-DATA\Tubes-PL-KEL-8\tb-alya\tb-alya\app\Core\Auth.php(11): App\Core\Database::one('SELECT id, nama...', Array)
+#4 C:\ITK\SEMSTER 3\BASIS-DATA\Tubes-PL-KEL-8\tb-alya\tb-alya\app\Controllers\AuthController.php(20): App\Core\Auth::attempt('Ana', 'TBAlya')
+#5 C:\ITK\SEMSTER 3\BASIS-DATA\Tubes-PL-KEL-8\tb-alya\tb-alya\app\Core\Router.php(41): App\Controllers\AuthController->login()
+#6 C:\ITK\SEMSTER 3\BASIS-DATA\Tubes-PL-KEL-8\tb-alya\tb-alya\public\index.php(49): App\Core\Router->dispatch('POST', '/login')
+#7 {main}
+[27-Nov-2026 08:08:05 Asia/Makassar] PDOException: SQLSTATE[HY000] [1049] Unknown database 'tb_alya' in C:\ITK\SEMSTER 3\BASIS-DATA\Tubes-PL-KEL-8\tb-alya\tb-alya\app\Core\Database.php:19
+Stack trace:
+#0 C:\ITK\SEMSTER 3\BASIS-DATA\Tubes-PL-KEL-8\tb-alya\tb-alya\app\Core\Database.php(19): PDO->__construct('mysql:host=127....', 'root', Object(SensitiveParameterValue), Array)
+#1 C:\ITK\SEMSTER 3\BASIS-DATA\Tubes-PL-KEL-8\tb-alya\tb-alya\app\Core\Database.php(31): App\Core\Database::pdo()
+#2 C:\ITK\SEMSTER 3\BASIS-DATA\Tubes-PL-KEL-8\tb-alya\tb-alya\app\Core\Database.php(45): App\Core\Database::run('SELECT id, nama...', Array)
+#3 C:\ITK\SEMSTER 3\BASIS-DATA\Tubes-PL-KEL-8\tb-alya\tb-alya\app\Core\Auth.php(11): App\Core\Database::one('SELECT id, nama...', Array)
+#4 C:\ITK\SEMSTER 3\BASIS-DATA\Tubes-PL-KEL-8\tb-alya\tb-alya\app\Controllers\AuthController.php(20): App\Core\Auth::attempt('pemilik', 'pemilik123')
+#5 C:\ITK\SEMSTER 3\BASIS-DATA\Tubes-PL-KEL-8\tb-alya\tb-alya\app\Core\Router.php(41): App\Controllers\AuthController->login()
+#6 C:\ITK\SEMSTER 3\BASIS-DATA\Tubes-PL-KEL-8\tb-alya\tb-alya\public\index.php(49): App\Core\Router->dispatch('POST', '/login')
+#7 {main}
+[27-Nov-2026 08:08:15 Asia/Makassar] PDOException: SQLSTATE[HY000] [1049] Unknown database 'tb_alya' in C:\ITK\SEMSTER 3\BASIS-DATA\Tubes-PL-KEL-8\tb-alya\tb-alya\app\Core\Database.php:19
+Stack trace:
+#0 C:\ITK\SEMSTER 3\BASIS-DATA\Tubes-PL-KEL-8\tb-alya\tb-alya\app\Core\Database.php(19): PDO->__construct('mysql:host=127....', 'root', Object(SensitiveParameterValue), Array)
+#1 C:\ITK\SEMSTER 3\BASIS-DATA\Tubes-PL-KEL-8\tb-alya\tb-alya\app\Core\Database.php(31): App\Core\Database::pdo()
+#2 C:\ITK\SEMSTER 3\BASIS-DATA\Tubes-PL-KEL-8\tb-alya\tb-alya\app\Core\Database.php(45): App\Core\Database::run('SELECT id, nama...', Array)
+#3 C:\ITK\SEMSTER 3\BASIS-DATA\Tubes-PL-KEL-8\tb-alya\tb-alya\app\Core\Auth.php(11): App\Core\Database::one('SELECT id, nama...', Array)
+#4 C:\ITK\SEMSTER 3\BASIS-DATA\Tubes-PL-KEL-8\tb-alya\tb-alya\app\Controllers\AuthController.php(20): App\Core\Auth::attempt('pemilik', 'pemilik123')
+#5 C:\ITK\SEMSTER 3\BASIS-DATA\Tubes-PL-KEL-8\tb-alya\tb-alya\app\Core\Router.php(41): App\Controllers\AuthController->login()
+#6 C:\ITK\SEMSTER 3\BASIS-DATA\Tubes-PL-KEL-8\tb-alya\tb-alya\public\index.php(49): App\Core\Router->dispatch('POST', '/login')
+#7 {main}
+[27-Nov-2026 08:08:41 Asia/Makassar] PDOException: SQLSTATE[HY000] [1049] Unknown database 'tb_alya' in C:\ITK\SEMSTER 3\BASIS-DATA\Tubes-PL-KEL-8\tb-alya\tb-alya\app\Core\Database.php:19
+Stack trace:
+#0 C:\ITK\SEMSTER 3\BASIS-DATA\Tubes-PL-KEL-8\tb-alya\tb-alya\app\Core\Database.php(19): PDO->__construct('mysql:host=127....', 'root', Object(SensitiveParameterValue), Array)
+#1 C:\ITK\SEMSTER 3\BASIS-DATA\Tubes-PL-KEL-8\tb-alya\tb-alya\app\Core\Database.php(31): App\Core\Database::pdo()
+#2 C:\ITK\SEMSTER 3\BASIS-DATA\Tubes-PL-KEL-8\tb-alya\tb-alya\app\Core\Database.php(45): App\Core\Database::run('SELECT id, nama...', Array)
+#3 C:\ITK\SEMSTER 3\BASIS-DATA\Tubes-PL-KEL-8\tb-alya\tb-alya\app\Core\Auth.php(11): App\Core\Database::one('SELECT id, nama...', Array)
+#4 C:\ITK\SEMSTER 3\BASIS-DATA\Tubes-PL-KEL-8\tb-alya\tb-alya\app\Controllers\AuthController.php(20): App\Core\Auth::attempt('pemilik', 'pemilik123')
+#5 C:\ITK\SEMSTER 3\BASIS-DATA\Tubes-PL-KEL-8\tb-alya\tb-alya\app\Core\Router.php(41): App\Controllers\AuthController->login()
+#6 C:\ITK\SEMSTER 3\BASIS-DATA\Tubes-PL-KEL-8\tb-alya\tb-alya\public\index.php(49): App\Core\Router->dispatch('POST', '/login')
+#7 {main}
+[27-Nov-2026 08:10:15 Asia/Makassar] PDOException: SQLSTATE[HY000] [1049] Unknown database 'tb_alya' in C:\ITK\SEMSTER 3\BASIS-DATA\Tubes-PL-KEL-8\tb-alya\tb-alya\app\Core\Database.php:19
+Stack trace:
+#0 C:\ITK\SEMSTER 3\BASIS-DATA\Tubes-PL-KEL-8\tb-alya\tb-alya\app\Core\Database.php(19): PDO->__construct('mysql:host=127....', 'root', Object(SensitiveParameterValue), Array)
+#1 C:\ITK\SEMSTER 3\BASIS-DATA\Tubes-PL-KEL-8\tb-alya\tb-alya\app\Core\Database.php(31): App\Core\Database::pdo()
+#2 C:\ITK\SEMSTER 3\BASIS-DATA\Tubes-PL-KEL-8\tb-alya\tb-alya\app\Core\Database.php(45): App\Core\Database::run('SELECT id, nama...', Array)
+#3 C:\ITK\SEMSTER 3\BASIS-DATA\Tubes-PL-KEL-8\tb-alya\tb-alya\app\Core\Auth.php(11): App\Core\Database::one('SELECT id, nama...', Array)
+#4 C:\ITK\SEMSTER 3\BASIS-DATA\Tubes-PL-KEL-8\tb-alya\tb-alya\app\Controllers\AuthController.php(20): App\Core\Auth::attempt('pemilik', 'pemilik123')
+#5 C:\ITK\SEMSTER 3\BASIS-DATA\Tubes-PL-KEL-8\tb-alya\tb-alya\app\Core\Router.php(41): App\Controllers\AuthController->login()
+#6 C:\ITK\SEMSTER 3\BASIS-DATA\Tubes-PL-KEL-8\tb-alya\tb-alya\public\index.php(49): App\Core\Router->dispatch('POST', '/login')
+#7 {main}
+[27-Nov-2026 08:10:25 Asia/Makassar] PDOException: SQLSTATE[HY000] [1049] Unknown database 'tb_alya' in C:\ITK\SEMSTER 3\BASIS-DATA\Tubes-PL-KEL-8\tb-alya\tb-alya\app\Core\Database.php:19
+Stack trace:
+#0 C:\ITK\SEMSTER 3\BASIS-DATA\Tubes-PL-KEL-8\tb-alya\tb-alya\app\Core\Database.php(19): PDO->__construct('mysql:host=127....', 'root', Object(SensitiveParameterValue), Array)
+#1 C:\ITK\SEMSTER 3\BASIS-DATA\Tubes-PL-KEL-8\tb-alya\tb-alya\app\Core\Database.php(31): App\Core\Database::pdo()
+#2 C:\ITK\SEMSTER 3\BASIS-DATA\Tubes-PL-KEL-8\tb-alya\tb-alya\app\Core\Database.php(45): App\Core\Database::run('SELECT id, nama...', Array)
+#3 C:\ITK\SEMSTER 3\BASIS-DATA\Tubes-PL-KEL-8\tb-alya\tb-alya\app\Core\Auth.php(11): App\Core\Database::one('SELECT id, nama...', Array)
+#4 C:\ITK\SEMSTER 3\BASIS-DATA\Tubes-PL-KEL-8\tb-alya\tb-alya\app\Controllers\AuthController.php(20): App\Core\Auth::attempt('pemilik', 'pemilik123')
+#5 C:\ITK\SEMSTER 3\BASIS-DATA\Tubes-PL-KEL-8\tb-alya\tb-alya\app\Core\Router.php(41): App\Controllers\AuthController->login()
+#6 C:\ITK\SEMSTER 3\BASIS-DATA\Tubes-PL-KEL-8\tb-alya\tb-alya\public\index.php(49): App\Core\Router->dispatch('POST', '/login')
+#7 {main}

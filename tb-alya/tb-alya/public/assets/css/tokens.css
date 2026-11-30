@@ -1,20 +1,38 @@
-/* Design token: warna. Dark mode mengikuti pengaturan perangkat. */
+/* Design token: dark chrome + light content panel (design-reference.md). */
 :root {
-  --bg: #f4f6fa;  --card: #fff;   --tx: #14213d; --mu: #667085; --bd: #e3e8f0;
-  --pr: #1e3a8a;  --prs: #e8edfb;
-  --ac: #f26a1b;  --acs: #fdeede; --act: #b8470a;
-  --ok: #0f7b45;  --oks: #e3f5ea;
-  --wr: #b42318;  --wrs: #fdebe9;
-  color-scheme: light;
-}
+  /* Dark chrome */
+  --chrome: #14151A;
+  --chrome-raised: #1F2026;
+  --chrome-field: #1E1F25;
+  --chrome-muted: #9A9CA5;
+  --chrome-border: #2A2C34;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #0e1424;  --card: #172038; --tx: #e8ecf6; --mu: #9aa5bd; --bd: #27324f;
-    --pr: #8fa8ff; --prs: #212c4e;
-    --ac: #ff8a4c; --acs: #3a2414; --act: #ff8a4c;
-    --ok: #4cd08a; --oks: #13302a;
-    --wr: #ff8a7e; --wrs: #3a1e22;
-    color-scheme: dark;
-  }
+  /* Light content */
+  --bg: #EEF2F6;
+  --card: #FFFFFF;
+  --tx: #111216;
+  --mu: #6E7079;
+  --bd: #D5D9DF;
+  --grid: #ECEEF1;
+
+  /* Pastel data accents */
+  --blue: #8FDDF5;
+  --mint: #A5F2C5;
+  --amber: #F7B76A;
+  --coral: #F4706C;
+  --charcoal: #25262B;
+  --cyan: #3FC1E0;
+
+  /* Semantic aliases used by the existing UI */
+  --pr: var(--charcoal);
+  --prs: var(--grid);
+  --ac: var(--charcoal);
+  --acs: #FEF0E1;
+  --act: #8A5316;
+  --ok: #1C6B49;
+  --oks: #E5F7EC;
+  --wr: #B23B3A;
+  --wrs: #FDEBEA;
+
+  color-scheme: light;
 }

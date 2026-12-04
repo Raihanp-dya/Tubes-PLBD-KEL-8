@@ -10,5 +10,5 @@
   <?php endforeach ?>
   --------------------------<br>
   <b>TOTAL <?= rp($sale['total']) ?></b> (<?= e($sale['metode']) ?>)<br>
-  <button type="button" class="btn btn--small noprint mt-8" data-print>Cetak nota</button>
+  <button type="button" class="btn btn--primary btn--block noprint mt-14" data-print>Cetak nota</button>
 </div>

@@ -7,7 +7,7 @@
 <div class="cards">
   <div class="box"><div class="muted">Pendapatan hari ini</div><div class="stat-value"><?= rp($hariIni['total']) ?></div></div>
   <div class="box"><div class="muted">Transaksi hari ini</div><div class="stat-value"><?= (int) $hariIni['jml'] ?></div></div>
-  <div class="box"><div class="muted">Stok menipis</div><div class="stat-value"><?= (int) $jumlahLow ?> barang</div></div>
+  <div class="box"><div class="muted">Stok menipis &amp; habis</div><div class="stat-value"><?= (int) $jumlahLow ?> barang</div></div>
   <?php if (is_owner()): ?>
     <div class="box"><div class="muted">Laba kotor hari ini</div><div class="stat-value"><?= rp($hariIni['laba']) ?></div></div>
   <?php endif ?>
@@ -30,13 +30,13 @@
 
 <div class="grid-tables">
   <div class="box">
-    <h2>Stok menipis</h2>
+    <h2>Stok menipis &amp; habis</h2>
     <div class="table-wrap"><table>
       <tr><th>Barang</th><th class="text-right">Stok</th><th class="text-right">Min.</th><th></th></tr>
-      <?php foreach ($menipis as $b): ?>
+      <?php foreach ($menipis as $b): $status = status_stok($b['stok'], $b['stok_min']); ?>
         <tr>
           <td><?= e($b['nama']) ?></td>
-          <td class="text-right"><span class="badge badge--low"><?= (int) $b['stok'] ?> <?= e($b['satuan']) ?></span></td>
+          <td class="text-right"><span class="badge <?= $status['badge'] ?>"><?= (int) $b['stok'] ?> <?= e($b['satuan']) ?></span></td>
           <td class="text-right"><?= (int) $b['stok_min'] ?></td>
           <td class="text-right"><a class="btn btn--small" href="<?= url('pembelian?restock=' . (int) $b['id']) ?>">Restock</a></td>
         </tr>

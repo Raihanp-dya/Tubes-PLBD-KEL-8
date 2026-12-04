@@ -1,38 +1,44 @@
-/* Design token: dark chrome + light content panel (design-reference.md). */
+/* Design token: ASCEND visual language (design-reference.md). */
 :root {
-  /* Dark chrome */
-  --chrome: #14151A;
-  --chrome-raised: #1F2026;
-  --chrome-field: #1E1F25;
-  --chrome-muted: #9A9CA5;
-  --chrome-border: #2A2C34;
-
-  /* Light content */
-  --bg: #EEF2F6;
+  /* Surface layering: page → frame → panel → card */
+  --page: #EFEFEF;
+  --frame: #F6F6F6;
+  --panel: #FAFAFA;
   --card: #FFFFFF;
-  --tx: #111216;
-  --mu: #6E7079;
-  --bd: #D5D9DF;
-  --grid: #ECEEF1;
+  --muted: #F3F3F3;
+  --track: #EFEFEF;
+  --tile: #F5F5F5;
 
-  /* Pastel data accents */
-  --blue: #8FDDF5;
-  --mint: #A5F2C5;
-  --amber: #F7B76A;
-  --coral: #F4706C;
-  --charcoal: #25262B;
-  --cyan: #3FC1E0;
+  /* Text */
+  --tx: #161616;
+  --mu: #6F6F6F;
+  --tertiary: #9A9A9A;
+
+  /* Borders / dividers */
+  --bd: #EBEBEB;
+  --divider: #EDEDED;
+
+  /* Brand & chart accents */
+  --pr: #6C33F0;
+  --pr-light: #8F63F7;
+  --teal: #7DE8D6;
+  --green: #22C73E;
+  --black: #1A1A1A;
+  --yellow: #FFE83D;
+
+  /* Semantic */
+  --ok: #1BA33A;
+  --oks: #DDF7E1;
+  --wr: #E5392F;
+  --wrs: #FFE3E1;
+  --tooltip: #111111;
 
   /* Semantic aliases used by the existing UI */
-  --pr: var(--charcoal);
-  --prs: var(--grid);
-  --ac: var(--charcoal);
-  --acs: #FEF0E1;
-  --act: #8A5316;
-  --ok: #1C6B49;
-  --oks: #E5F7EC;
-  --wr: #B23B3A;
-  --wrs: #FDEBEA;
+  --bg: var(--page);
+  --prs: #F1EAFE;
+  --ac: var(--pr);
+  --acs: #DDF7F1;
+  --act: #0E7A6B;
 
   color-scheme: light;
 }

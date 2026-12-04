@@ -1,3 +1,39 @@
 @media print {
   aside, .topbar, .noprint { display: none !important; }
+
+  /*
+   * Halaman kasir yang memuat nota: cetak hanya blok .nota.
+   * body:has(.nota) memastikan aturan ini tidak berlaku di halaman tanpa nota.
+   */
+  body:has(.nota) .app,
+  body:has(.nota) .app > div,
+  body:has(.nota) main,
+  body:has(.nota) .grid-pos,
+  body:has(.nota) .box {
+    display: block !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    min-height: 0 !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    background: none !important;
+    box-shadow: none !important;
+  }
+
+  /* Sembunyikan semua isi halaman selain kotak yang memuat nota. */
+  body:has(.nota) main > :not(:has(.nota)),
+  body:has(.nota) .grid-pos > :not(:has(.nota)),
+  body:has(.nota) .box > :not(.nota) {
+    display: none !important;
+  }
+
+  /* Nota tampil bersih tanpa bingkai/latar kartu. */
+  body:has(.nota) .nota {
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    background: none !important;
+  }
 }

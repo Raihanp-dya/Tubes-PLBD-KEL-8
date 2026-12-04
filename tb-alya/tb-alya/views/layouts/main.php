@@ -31,7 +31,7 @@ $user = auth_user();
         <a href="<?= url($path) ?>" class="<?= current_path() === $path ? 'is-active' : '' ?>">
           <?= e($label) ?>
           <?php if ($path === '/stok' && $lowCount > 0): ?>
-            <span class="badge badge--low"><?= (int) $lowCount ?></span>
+            <span class="badge badge--low" title="<?= (int) $lowCount ?> barang perlu restock"><?= (int) $lowCount ?></span>
           <?php endif ?>
         </a>
       <?php endforeach ?>

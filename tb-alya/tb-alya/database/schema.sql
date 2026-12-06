@@ -2,6 +2,7 @@
 -- Uang disimpan sebagai integer rupiah (BIGINT), bukan desimal.
 
 CREATE DATABASE IF NOT EXISTS tb_alya CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+
 USE tb_alya;
 
 DROP TABLE IF EXISTS pembelian_item, pembelian, penjualan_item, penjualan, barang, kategori, users;

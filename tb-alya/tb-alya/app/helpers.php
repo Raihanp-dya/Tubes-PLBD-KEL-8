@@ -30,6 +30,24 @@ function rp(int|float|string $n): string
     return "Rp" . number_format((int) round((float) $n), 0, ",", ".");
 }
 
+/**
+ * Status stok barang: Habis (<= 0), Menipis (<= stok_min), atau Aman.
+ * Satu sumber logika agar label & warna badge konsisten di semua view.
+ * @return array{label: string, badge: string, perlu_restock: bool}
+ */
+function status_stok(int|string $stok, int|string $stokMin): array
+{
+    $s = (int) $stok;
+    $min = (int) $stokMin;
+    if ($s <= 0) {
+        return ["label" => "Habis", "badge" => "badge--habis", "perlu_restock" => true];
+    }
+    if ($s <= $min) {
+        return ["label" => "Menipis", "badge" => "badge--low", "perlu_restock" => true];
+    }
+    return ["label" => "Aman", "badge" => "badge--ok", "perlu_restock" => false];
+}
+
 /** Potong teks ke $maks karakter (aman untuk UTF-8, tanpa ekstensi mbstring). */
 function potong(string $s, int $maks): string
 {

@@ -1,20 +1,44 @@
-/* Design token: warna. Dark mode mengikuti pengaturan perangkat. */
+/* Design token: ASCEND visual language (design-reference.md). */
 :root {
-  --bg: #f4f6fa;  --card: #fff;   --tx: #14213d; --mu: #667085; --bd: #e3e8f0;
-  --pr: #1e3a8a;  --prs: #e8edfb;
-  --ac: #f26a1b;  --acs: #fdeede; --act: #b8470a;
-  --ok: #0f7b45;  --oks: #e3f5ea;
-  --wr: #b42318;  --wrs: #fdebe9;
-  color-scheme: light;
-}
+  /* Surface layering: page → frame → panel → card */
+  --page: #EFEFEF;
+  --frame: #F6F6F6;
+  --panel: #FAFAFA;
+  --card: #FFFFFF;
+  --muted: #F3F3F3;
+  --track: #EFEFEF;
+  --tile: #F5F5F5;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #0e1424;  --card: #172038; --tx: #e8ecf6; --mu: #9aa5bd; --bd: #27324f;
-    --pr: #8fa8ff; --prs: #212c4e;
-    --ac: #ff8a4c; --acs: #3a2414; --act: #ff8a4c;
-    --ok: #4cd08a; --oks: #13302a;
-    --wr: #ff8a7e; --wrs: #3a1e22;
-    color-scheme: dark;
-  }
+  /* Text */
+  --tx: #161616;
+  --mu: #6F6F6F;
+  --tertiary: #9A9A9A;
+
+  /* Borders / dividers */
+  --bd: #EBEBEB;
+  --divider: #EDEDED;
+
+  /* Brand & chart accents */
+  --pr: #6C33F0;
+  --pr-light: #8F63F7;
+  --teal: #7DE8D6;
+  --green: #22C73E;
+  --black: #1A1A1A;
+  --yellow: #FFE83D;
+
+  /* Semantic */
+  --ok: #1BA33A;
+  --oks: #DDF7E1;
+  --wr: #E5392F;
+  --wrs: #FFE3E1;
+  --tooltip: #111111;
+
+  /* Semantic aliases used by the existing UI */
+  --bg: var(--page);
+  --prs: #F1EAFE;
+  --ac: var(--pr);
+  --acs: #DDF7F1;
+  --act: #0E7A6B;
+
+  color-scheme: light;
 }
